@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Alessandro Amorim, Desenvolvedor Fullstack Jr. especializado em soluções web modernas e eficientes.">
+    <title>Portfólio - Alessandro Amorim</title>
+    <!-- Tailwind CSS CDN for high-level styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        body { font-family: 'DM Sans', sans-serif; scroll-behavior: smooth; }
+        .navbar { position: sticky; top: 0; z-index: 50; transition: box-shadow 0.3s; }
+        .navbar-shadow { box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .card-hover { transition: transform 0.3s, box-shadow 0.3s; }
+        .card-hover:hover { transform: scale(1.05); box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+        .dark-mode { background-color: #1a202c; color: #e2e8f0; }
+        .dark-mode .navbar { background-color: #2d3748; }
+        /* Additional high-level CSS for animations and responsiveness */
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .animate-fade { animation: fadeIn 1s ease-in; }
+        @media (max-width: 768px) { .header__left { text-align: center; } }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navbar with Sticky and Shadow on Scroll -->
+    <nav class="navbar bg-white py-4">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="/" class="text-xl font-bold">Alessandro Amorim</a>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#header" class="hover:text-blue-600">Início</a></li>
+                <li><a href="#about" class="hover:text-blue-600">Sobre</a></li>
+                <li><a href="#skills" class="hover:text-blue-600">Habilidades</a></li>
+                <li><a href="#projects" class="hover:text-blue-600">Projetos</a></li>
+                <li><a href="#footer" class="hover:text-blue-600">Contato</a></li>
+            </ul>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="focus:outline-none">
+                    <img src="./Assets/menu.svg" alt="menu" class="w-6 h-6">
+                </button>
+                <ul id="mobile-menu" class="hidden flex-col space-y-4 mt-4">
+                    <li><a href="#header">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#footer">Contato</a></li>
+                </ul>
+            </div>
+            <!-- Dark Mode Toggle -->
+            <button id="dark-mode-toggle" class="ml-4 px-3 py-1 bg-gray-200 rounded">Dark Mode</button>
+        </div>
+    </nav>
+
+    <!-- Header with Fade-in Animation -->
+    <header id="header" class="max-w-7xl mx-auto px-4 py-16 fade-in">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div class="header__left">
+                <h1 class="text-4xl font-bold mb-4">Olá! Sou Alessandro Amorim, Desenvolvedor Fullstack Jr.</h1>
+                <p class="mb-4">Como desenvolvedor júnior especializado em sistemas web, crio aplicações modernas, responsivas e funcionais que impulsionam negócios.</p>
+                <p class="mb-4">Com foco em back-end, front-end e automação, utilizo as melhores práticas e tecnologias para entregar resultados eficientes, escaláveis e centrados no usuário.</p>
+                <p class="mb-4">Imagine seu negócio crescendo com soluções que otimizam processos, melhoram a experiência do cliente e geram mais leads – é isso que eu entrego!</p>
+                <p>Pronto para elevar seu projeto? Clique abaixo e descubra como posso ajudar você a alcançar resultados reais.</p>
+                <a href="#footer" class="btn bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700">Saiba Mais e Agende uma Consulta Gratuita!</a>
+            </div>
+            <div class="header-image">
+                <img src="./Assets/eu-redimensionado-para-500x667.jpeg" alt="Foto profissional de Alessandro Amorim" class="rounded-lg shadow-lg" loading="lazy">
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section with Grid Layout -->
+    <section id="about" class="bg-white py-16 fade-in">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+            <div class="about__left">
+                <h2 class="text-3xl font-bold mb-4">Além do Código: Quem Sou Eu?</h2>
+                <p class="mb-4">Que tal se conectar comigo nas redes sociais e ver de perto como transformo desafios em oportunidades de sucesso?</p>
+                <ul class="flex space-x-4">
+                    <li><a href="https://www.instagram.com/wtffamorim/" target="_blank"><img src="Assets/iconfinder-social-media-applications-3instagram-4102579_113804.png" alt="Instagram" class="w-8 h-8"></a></li>
+                    <li><a href="https://www.linkedin.com/in/alessandro-amorim-383073304/" target="_blank"><img src="Assets/linkedin_socialnetwork_17441.png" alt="Linkedin" class="w-8 h-8"></a></li>
+                    <li><a href="https://w.app/0pud2z" target="_blank"><img src="./Assets/whatsapp_chat_message_communication_icon_193154.png" alt="WhatsApp" class="w-8 h-8"></a></li>
+                </ul>
+            </div>
+            <div class="about__right">
+                <h3 class="text-2xl font-semibold mb-4">Desenvolvedor Fullstack Jr. Apaixonado por Tecnologia e Soluções que Geram Resultados</h3>
+                <p class="mb-4">Olá, sou Alessandro Amorim, um desenvolvedor fullstack júnior obcecado por inovação e eficiência.</p>
+                <p class="mb-4">Iniciando minha jornada no desenvolvimento web, já domino tecnologias variadas para criar soluções robustas, escaláveis e personalizadas que resolvem problemas reais dos clientes.</p>
+                <p class="mb-4">Adoro o desafio de inovar em projetos complexos, sempre priorizando o crescimento profissional e o impacto positivo nos negócios.</p>
+                <p class="mb-4">Se você busca um parceiro que une criatividade técnica com foco em resultados mensuráveis – como aumento de conversões e redução de custos –, vamos conversar!</p>
+                <p>Conecte-se agora e veja como posso impulsionar seu projeto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section with Cards and Hover Effects -->
+    <section id="skills" class="py-16 bg-gray-100 fade-in">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4 text-center">Minha Caixinha de Ferramentas</h2>
+            <p class="mb-8 text-center">Explore as competências que domino para entregar soluções criativas, funcionais e de alto desempenho, ajudando você a captar mais leads e crescer exponencialmente.</p>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="skills__item bg-white p-6 rounded-lg shadow card-hover">
+                    <img src="/assets/notebook.png" alt="Desenvolvimento Web" class="mx-auto mb-4 w-16 h-16">
+                    <h3 class="text-xl font-semibold mb-2">Desenvolvimento Web</h3>
+                    <p>Expertise fullstack em tecnologias modernas para criar aplicações que otimizam operações e impulsionam vendas.</p>
+                </div>
+                <div class="skills__item bg-white p-6 rounded-lg shadow card-hover">
+                    <img src="/assets/colors.png" alt="Web Design" class="mx-auto mb-4 w-16 h-16">
+                    <h3 class="text-xl font-semibold mb-2">Web Design</h3>
+                    <p>Crio layouts responsivos e modernos que capturam atenção, melhoram a usabilidade e aumentam taxas de conversão em até 30%.</p>
+                </div>
+                <div class="skills__item bg-white p-6 rounded-lg shadow card-hover">
+                    <img src="/assets/phone.png" alt="UX/UI Design" class="mx-auto mb-4 w-16 h-16">
+                    <h3 class="text-xl font-semibold mb-2">UX/UI Design</h3>
+                    <p>Designs intuitivos e visualmente impactantes que elevam a experiência do usuário, reduzindo abandonos e fomentando lealdade à marca.</p>
+                </div>
+                <div class="skills__item bg-white p-6 rounded-lg shadow card-hover">
+                    <img src="/assets/files.png" alt="Gerenciamento de Versões" class="mx-auto mb-4 w-16 h-16">
+                    <h3 class="text-xl font-semibold mb-2">Gerenciamento de Versões</h3>
+                    <p>Uso de ferramentas avançadas para controlar projetos com precisão, garantindo entregas ágeis, sem erros e dentro do prazo.</p>
+                </div>
+            </div>
+            <p class="mt-8 text-center">Essas habilidades não são apenas técnicas – elas são ferramentas para o seu sucesso. Interessado em uma avaliação gratuita do seu site atual? Contate-me hoje!</p>
+        </div>
+    </section>
+
+    <!-- Projects Section with Reversed Layout and Links -->
+    <section id="projects" class="py-16 fade-in">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4 text-center">Projetos em Destaque</h2>
+            <p class="mb-8 text-center">Veja como transformei ideias em projetos de sucesso que geram eficiência, leads e crescimento – e imagine o que posso fazer pelo seu!</p>
+            <ul class="space-y-12">
+                <li class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="image">
+                        <img src="/assets/optimização.gif" alt="Script de Otimização" class="rounded-lg shadow-lg">
+                    </div>
+                    <div class="projects__info">
+                        <h3 class="text-2xl font-semibold mb-4">Script de Otimização de Sistemas Operacionais Automatizado</h3>
+                        <p class="mb-4">Criei scripts que limpam arquivos, ajustam inicializações e monitoram desempenho, resultando em até 50% mais velocidade e estabilidade.</p>
+                        <p class="mb-4">Reduza falhas e aumente a produtividade da sua equipe – perfeito para empresas que precisam de performance máxima.</p>
+                        <a href="#" class="text-blue-600 hover:underline">Leia mais e solicite uma demo gratuita!</a>
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-2 gap-8 items-center md:grid-flow-col-dense">
+                    <div class="projects__info order-last md:order-first">
+                        <h3 class="text-2xl font-semibold mb-4">Desenvolvimento de Chatbot Inteligente</h3>
+                        <p class="mb-4">Desenvolvi chatbots integrados a WhatsApp, sites e redes sociais, otimizando atendimentos e reduzindo custos em suporte em 40%.</p>
+                        <p class="mb-4">Automatize sua comunicação e capture leads 24/7 – ideal para e-commerces e serviços.</p>
+                        <a href="#" class="text-blue-600 hover:underline">Leia mais e agende uma integração personalizada!</a>
+                    </div>
+                    <div class="image">
+                        <img src="./Assets/chatbot.jpg" alt="Chatbot" class="rounded-lg shadow-lg">
+                    </div>
+                </li>
+                <li class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="image">
+                        <img src="./assets/landigpage2.webp" alt="Landing Page" class="rounded-lg shadow-lg">
+                    </div>
+                    <div class="projects__info">
+                        <h3 class="text-2xl font-semibold mb-4">Landing Pages Otimizadas para Conversão</h3>
+                        <p class="mb-4">Construo páginas focadas em leads, com design responsivo e integrações de marketing, elevando taxas de captura em até 60%.</p>
+                        <p class="mb-4">Divulgue produtos ou serviços com eficiência e veja seu funil de vendas explodir.</p>
+                        <a href="#" class="text-blue-600 hover:underline">Leia mais e receba uma proposta exclusiva!</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer with Contact Form Integration Placeholder -->
+    <footer id="footer" class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-4">Vamos Conversar e Transformar Seu Projeto em Sucesso?</h2>
+            <p class="mb-4">Estou ansioso para entender suas necessidades e mostrar como minhas soluções podem gerar resultados imediatos, como mais leads e eficiência operacional.</p>
+            <p class="mb-4">Contate-me agora e ganhe uma análise gratuita do seu site ou ideia de projeto!</p>
+            <div class="mb-4">
+                <span class="block">alessandrxd12345br@gmail.com</span>
+                <span>(28) 99999-8270</span>
+            </div>
+            <ul class="flex space-x-4 mb-4">
+                <li><a href="https://www.instagram.com/wtffamorim/" target="_blank"><img src="Assets/iconfinder-social-media-applications-3instagram-4102579_113804.png" alt="Instagram" class="w-6 h-6 filter invert"></a></li>
+                <li><a href="https://www.linkedin.com/in/alessandro-amorim-383073304/" target="_blank"><img src="Assets/linkedin_socialnetwork_17441.png" alt="Linkedin" class="w-6 h-6 filter invert"></a></li>
+                <li><a href="https://w.app/0pud2z" target="_blank"><img src="./Assets/whatsapp_chat_message_communication_icon_193154.png" alt="Whatsapp" class="w-6 h-6 filter invert"></a></li>
+            </ul>
+            <!-- Simple Contact Form (High-level feature) -->
+            <form id="contact-form" class="space-y-4">
+                <input type="text" placeholder="Seu Nome" class="w-full p-2 rounded bg-gray-700 text-white">
+                <input type="email" placeholder="Seu Email" class="w-full p-2 rounded bg-gray-700 text-white">
+                <textarea placeholder="Sua Mensagem" class="w-full p-2 rounded bg-gray-700 text-white h-32"></textarea>
+                <button type="submit" class="bg-blue-600 px-6 py-2 rounded hover:bg-blue-700">Enviar</button>
+            </form>
+            <p class="mt-4 text-center">@ 2024 Alessandro Amorim. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity: Menu Toggle, Dark Mode, Fade-in on Scroll, Form Submission -->
+    <script>
+        // Navbar Shadow on Scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('navbar-shadow', window.scrollY > 0);
+        });
+
+        // Mobile Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Dark Mode Toggle
+        document.getElementById('dark-mode-toggle').addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const button = document.getElementById('dark-mode-toggle');
+            button.textContent = document.body.classList.contains('dark-mode') ? 'Light Mode' : 'Dark Mode';
+        });
+
+        // Fade-in on Scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        fadeElements.forEach(el => observer.observe(el));
+
+        // Contact Form Submission (Placeholder for EmailJS or similar)
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso! (Simulação)');
+        });
+    </script>
+</body>
+</html>
